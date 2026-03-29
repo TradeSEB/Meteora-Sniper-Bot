@@ -204,25 +204,7 @@ protoc --plugin=protoc-gen-ts=./node_modules/.bin/protoc-gen-ts \
 - Check if Meteora program IDs are correct
 - Ensure account subscription is working
 
-## Contributing
+## 📞 Support
 
-Contributions are welcome! Please ensure:
-- Code follows TypeScript best practices
-- All new features include proper error handling
-- Logging is comprehensive
-- Documentation is updated
-
-## License
-
-MIT License - see LICENSE file for details
-
-## Disclaimer
-
-This bot is for educational purposes. Trading cryptocurrencies involves significant risk. Use at your own risk. The authors are not responsible for any financial losses incurred while using this bot.
-
-## Support
-
-For issues and questions:
-- Check the logs in `logs/` directory
-- Review configuration in `.env`
-- Ensure all dependencies are installed correctly
+- telegram: https://t.me/trade_SEB
+- twitter:  https://x.com/TradeSEB_
